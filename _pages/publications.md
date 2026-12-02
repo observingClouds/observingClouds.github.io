@@ -23,6 +23,8 @@ author_profile: true
     <div class="ce-bodytext">
       <div class="csl-right-inline" style="margin: 0 .4em 0 2.5em; ">
         <div class="frame frame-default frame-type-list frame-layout-0 frame-space-after-small" id="c32315">
+          <h1>submitted</h1>
+          <p><strong>Schulz, H.</strong>; Stevens, B.; Wood, R.. (submitted). “Mesoscale adjustments to cloud condensation nuclei concentration changes in the downwind trades.”</p>
           <h1>2026</h1>
           <p>Eastman, R.; Stopa J.; Foster, R.; Vandemark, D.; <strong>Schulz, H.</strong>. 2026. “The Association Between Rain Rates in Shallow Subtropical Marine Clouds and Marine Atmospheric Boundary Layer Circulations Observed by Synthetic Aperture Radar.” <i>Journal of Geophysical Research: Atmospheres</i>, <a href="https://doi.org/10.1029/2026JD047206">10.1029/2026JD047206</a></p>
           <p>Schiller-Weiss, I.; Hátún, H.; Olsen, S. M.; Larsen, K. M.; <strong>Schulz, H.</strong> (2026). "Pathways and Upstream Origins of Warming Dense Waters Supplying the Faroe Bank Channel Overflow." <i>Journal of Geophysical Research: Oceans</i>, <a href="https://doi.org/10.1029/2026JC024510">10.1029/2026JC024510</a></p>
